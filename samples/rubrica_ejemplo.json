@@ -1,0 +1,79 @@
+{
+  "rubric_name": "Rúbrica analítica para foro de discusión",
+  "task_reference": "S2-Foro de Discusión: La importancia de la Aritmética Básica",
+  "max_score": 10,
+  "levels": [
+    { "name": "Excelente", "min_percentage": 90 },
+    { "name": "Bueno", "min_percentage": 75 },
+    { "name": "Básico", "min_percentage": 60 },
+    { "name": "Insuficiente", "min_percentage": 0 }
+  ],
+  "criteria": [
+    {
+      "id": "c1",
+      "name": "Comprensión conceptual",
+      "indicator": "Explica con claridad los conceptos de aritmética básica y su relevancia educativa.",
+      "max_score": 2,
+      "descriptors": {
+        "Excelente": "Integra conceptos, ejemplos y relación con la práctica docente.",
+        "Bueno": "Explica los conceptos principales con relación general al aula.",
+        "Básico": "Presenta definiciones simples con poca integración pedagógica.",
+        "Insuficiente": "No evidencia comprensión suficiente del tema."
+      }
+    },
+    {
+      "id": "c2",
+      "name": "Argumentación y reflexión crítica",
+      "indicator": "Sustenta sus ideas de manera coherente, reflexiva y fundamentada.",
+      "max_score": 2,
+      "descriptors": {
+        "Excelente": "Argumenta con profundidad y conecta teoría, experiencia y contexto educativo.",
+        "Bueno": "Argumenta con coherencia, aunque puede profundizar más.",
+        "Básico": "Presenta opiniones generales con bajo sustento.",
+        "Insuficiente": "La respuesta es superficial o poco relacionada."
+      }
+    },
+    {
+      "id": "c3",
+      "name": "Aplicación didáctica",
+      "indicator": "Propone estrategias o ejemplos para enseñar aritmética básica.",
+      "max_score": 2,
+      "descriptors": {
+        "Excelente": "Propone estrategias aplicables, contextualizadas y pertinentes.",
+        "Bueno": "Propone estrategias adecuadas, aunque generales.",
+        "Básico": "Menciona actividades sin suficiente desarrollo didáctico.",
+        "Insuficiente": "No propone aplicaciones concretas."
+      }
+    },
+    {
+      "id": "c4",
+      "name": "Pertinencia de la respuesta",
+      "indicator": "Responde a la consigna y mantiene relación con los subtemas trabajados.",
+      "max_score": 2,
+      "descriptors": {
+        "Excelente": "Cumple la consigna y articula varios subtemas con claridad.",
+        "Bueno": "Cumple la consigna con relación adecuada al tema.",
+        "Básico": "Responde parcialmente la consigna.",
+        "Insuficiente": "Se aleja del propósito de la actividad."
+      }
+    },
+    {
+      "id": "c5",
+      "name": "Comunicación académica",
+      "indicator": "Presenta ideas claras, ordenadas y respetuosas.",
+      "max_score": 2,
+      "descriptors": {
+        "Excelente": "Redacción clara, organizada y con tono académico.",
+        "Bueno": "Comunica las ideas de manera comprensible.",
+        "Básico": "Presenta problemas de organización o claridad.",
+        "Insuficiente": "La comunicación dificulta comprender el aporte."
+      }
+    }
+  ],
+  "rules": [
+    "Evaluar únicamente lo que aparece en la evidencia.",
+    "No inventar información no presente en la entrega.",
+    "Marcar un criterio como no evaluable si no hay información suficiente.",
+    "La nota sugerida debe ser revisada y aprobada por el docente."
+  ]
+}
